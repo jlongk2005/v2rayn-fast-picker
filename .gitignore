@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.log
+outputs/
+work/
+V2rayNFastPicker-diagnostics.txt

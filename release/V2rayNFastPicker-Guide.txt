@@ -1,0 +1,26 @@
+V2rayNFastPicker 使用说明 / User Guide
+
+1. 建议把 V2rayNFastPicker.exe 放到 v2rayN.exe 同一目录。
+   Put V2rayNFastPicker.exe in the same folder as v2rayN.exe.
+
+2. 点击“测速 / Test”时，如果 v2rayN 没运行，工具会自动启动同目录的 v2rayN.exe。
+   When you click "测速 / Test", the tool starts v2rayN.exe from the same folder if v2rayN is not running.
+
+3. 如果 v2rayN 缩到系统托盘，工具会尝试唤起主窗口。
+   If v2rayN is minimized to the system tray, the tool tries to restore its main window.
+
+4. 等待测速完成后，在最快三个节点里点击要切换的节点。
+   After testing finishes, click one of the three fastest nodes to switch to it.
+
+5. 可以把小窗拖到屏幕边缘，松手后会吸附；鼠标移开后会自动隐身，只露出一条蓝色边。
+   Drag the mini window to a screen edge to dock it. It auto-hides when the mouse leaves, leaving a blue edge strip.
+
+Notes:
+- 本工具不修改 v2rayN 配置文件，不保存节点信息。
+  This tool does not edit v2rayN config files or save node data.
+- 它只操作 v2rayN 当前显示的分组。
+  It only works on the group currently shown in v2rayN.
+- “最快”按 v2rayN Ctrl+R 后表格里的延迟结果排序。
+  "Fastest" is sorted by the latency results shown by v2rayN after Ctrl+R.
+- 读不到结果时会自动写出诊断文件，位置与 exe 相同。
+  If results cannot be read, a diagnostics file is written next to the exe.
